@@ -1,4 +1,6 @@
 # HAWKINS — Mapa pós-Mundo Invertido (Roblox / Studio Lite)
+
+> **Regras obrigatórias de desenvolvimento:** ver [`REGRAS.md`](REGRAS.md) (valem para todas as etapas).
 ## Documento de Pesquisa e Planejamento Técnico — Etapa 1
 
 > **Status:** planejamento. Nenhum mapa foi construído e nenhum script de construção foi escrito.
@@ -77,7 +79,8 @@ folhas) — coerente com o período e **muito mais barata em Parts**.
 - Cobertura menciona que as fendas foram **cobertas com placas de metal** e que há uma **base militar** em
   torno do portal central e postos de controle [IMPRENSA — não conferido].
 - **Uso no mapa:** cercas, barreiras, sacos de areia, holofotes, tendas e postos de controle como
-  **camada opcional** [ADAPTAÇÃO]. Não vou modelar a base militar como "fiel" sem referência visual.
+  **camada obrigatória** (definido pelo usuário na revisão 2), modelada como [ADAPTAÇÃO]: não vou chamar a base
+  militar de "fiel" sem referência visual.
 
 ### 2.4 Como o Mundo Invertido afeta o ambiente [SÉRIE]
 | Elemento | Na série | Tradução para o jogo |
@@ -204,7 +207,7 @@ Legenda: `^` cristas de borda · `F` floresta · `R` bairro residencial (estilo 
 | R12 | "Estrada de Fred" (origem 2) | (240, 860) | estrada rural na floresta sul | 30 | **Origem da Fenda 2** |
 | R13 | Hospital | (−300, 360) | 200 × 140 | 34 | Transição (Fenda 1 passa perto) |
 | R14 | Pedreira Sattler | (−900, −820) | 220 × 220 | cava até −20 | Natural, preservada (opcional) |
-| R15 | Cratera Central / Zona militar opcional | (160, 40) | Ø 180 (cratera) + 120 de perímetro | fundo em −160 | Epicentro |
+| R15 | Cratera Central / Zona militar | (160, 40) | Ø 180 (cratera) + 120 de perímetro | fundo em −160 | Epicentro |
 | R16 | Floresta periférica | anel externo | — | 40–140 | Preenchimento visual + trilhas |
 
 ### 3.4 Ruas, cruzamentos e caminhos
@@ -408,7 +411,7 @@ Melvald's; recepção do Laboratório; delegacia). Os demais prédios têm janel
   correio, telefones públicos, bancos, lixeiras, cercas (picket / alambrado).
 - **Veículos:** 5 modelos genéricos de baixo custo (10–18 Parts cada), alguns abandonados com portas
   abertas, 2–3 caídos parcialmente em fendas, bicicletas BMX.
-- **Camada militar opcional [ADAPTAÇÃO inspirada em IMPRENSA T5]:** barreiras de concreto, sacos de areia,
+- **Camada militar (obrigatória desde a revisão 2) [ADAPTAÇÃO inspirada em IMPRENSA T5]:** barreiras de concreto, sacos de areia,
   cercas com arame, holofotes, tendas, caminhões genéricos, pontes metálicas sobre fendas.
 
 ### 6.4 Destruição fisicamente integrada
@@ -708,7 +711,7 @@ Terrain   ← relevo, ruas de asfalto, água, fendas, Clouds
 | 47 | `HK_47_Destruicao` | Script | Aplica dano por distância às fendas em todos os modelos | 220 | 41–46 |
 | 50 | `HK_50_Arvores` | Script | Árvores e arbustos por densidade de zona | 220 | 47 |
 | 51 | `HK_51_Contaminacao` | Script | Árvores mortas, cipós em paredes, tentáculos das fendas | 250 | 50 |
-| 52 | `HK_52_Props` | Script | Veículos, mobiliário urbano, camada militar opcional | 270 | 47 |
+| 52 | `HK_52_Props` | Script | Veículos, mobiliário urbano, camada militar | 270 | 47 |
 | 60 | `HK_60_Limites` | Script | Paredes invisíveis, zonas de morte (respawn), plataforma de espera, spawn | 150 | 32 |
 | 70 | `HK_70_Iluminacao` | Script | Lighting, Atmosphere, Clouds, pós-processamento, Sky | 140 | 00 |
 | 71 | `HK_71_Efeitos` | Script | Emissores de esporos, luzes da cratera, ciclo de relâmpago | 200 | 32, 70 |
